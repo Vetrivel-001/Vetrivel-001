@@ -128,5 +128,3 @@ Alpha Arts and Science College, Chennai
 ---
 
 ### 💡 "Learn. Build. Improve. Repeat."
-
-Thanks for visiting my profile! ⭐
